@@ -1,0 +1,21 @@
+[Unit]
+Description=Ather user bot (aiogram 3, @athermess_bot)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ilito12
+WorkingDirectory=/home/ilito12/ather_user_bot
+EnvironmentFile=/home/ilito12/ather_user_bot/.env
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/ilito12/ather_user_bot/venv/bin/python /home/ilito12/ather_user_bot/aiogram/user_bot.py
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

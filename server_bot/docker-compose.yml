@@ -1,0 +1,29 @@
+# Ather home-server bots in Docker.
+#
+#   docker compose up -d --build
+#   docker compose logs -f ather_bot
+#
+# ВАЖНО: не запускайте одновременно systemd-юниты ather_bot/ather_user_bot
+# и эти контейнеры — Telegram не допускает два getUpdates на один токен.
+services:
+  ather_bot:
+    build: .
+    container_name: ather_bot
+    restart: unless-stopped
+    env_file:
+      - ./.env
+    environment:
+      BACKUP_DIR: /app/backups
+      RELEASE_DIR: /app/releases
+    volumes:
+      - ./backups:/app/backups
+      - ./releases:/app/releases
+    command: ["python", "bot.py"]
+
+  ather_user_bot:
+    build: .
+    container_name: ather_user_bot
+    restart: unless-stopped
+    env_file:
+      - ./.env.user
+    command: ["python", "user_bot.py"]

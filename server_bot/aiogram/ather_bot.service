@@ -1,0 +1,23 @@
+[Unit]
+Description=Ather admin bot (aiogram 3, @servv1211_bot)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ilito12
+WorkingDirectory=/home/ilito12/ather_bot
+EnvironmentFile=/home/ilito12/ather_bot/.env
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/ilito12/ather_bot/venv/bin/python /home/ilito12/ather_bot/aiogram/server_bot.py
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+# /status и /backup работают с docker и файлами
+SupplementaryGroups=docker
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

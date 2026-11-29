@@ -1,0 +1,6 @@
+python-telegram-bot[socks]==22.8
+aiogram>=3.32,<4
+httpx==0.28.1
+psutil==6.1.0
+python-dotenv==1.1.1
+telegram-premium-emojis>=1.0.0

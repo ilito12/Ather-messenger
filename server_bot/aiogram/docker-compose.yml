@@ -1,0 +1,62 @@
+# Ather / Ilito bots (aiogram 3.32, Bot API 10.x) — домашний сервер 192.168.1.5
+#
+#   cp .env.example .env && cp .env.example .env.user   # вписать токены
+#   docker compose up -d --build
+#   docker compose logs -f server_bot
+#
+# ВАЖНО: не запускать одновременно с systemd-юнитами ather_bot/ather_user_bot —
+# Telegram разрешает только один getUpdates на токен (иначе 409 Conflict).
+
+services:
+  server_bot:
+    build:
+      context: ..
+      dockerfile: aiogram/Dockerfile
+    container_name: ather_server_bot
+    restart: unless-stopped
+    command: ["python", "aiogram/server_bot.py"]
+    env_file:
+      - ./.env
+    environment:
+      APP_DIR: /app
+      BACKUP_DIR: /app/backups
+      APK_DIR: /app/apk
+      RELEASE_SCRIPT: /app/build_and_notify.sh
+    volumes:
+      - ./backups:/app/backups
+      - ./apk:/app/apk
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    group_add:
+      - "${DOCKER_GID:-999}"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import sys; sys.exit(0)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  user_bot:
+    build:
+      context: ..
+      dockerfile: aiogram/Dockerfile
+    container_name: ather_user_bot
+    restart: unless-stopped
+    command: ["python", "aiogram/user_bot.py"]
+    env_file:
+      - ./.env.user
+    environment:
+      APP_DIR: /app
+      APK_DIR: /app/apk
+    volumes:
+      - ./apk:/app/apk
+    depends_on:
+      - server_bot
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

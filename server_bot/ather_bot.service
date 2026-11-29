@@ -1,0 +1,21 @@
+[Unit]
+Description=Ather Messenger admin bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ilito12
+Group=ilito12
+WorkingDirectory=/home/ilito12/ather_bot
+EnvironmentFile=/home/ilito12/ather_bot/.env
+ExecStart=/home/ilito12/ather_bot/venv/bin/python /home/ilito12/ather_bot/bot.py
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
