@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 <img src="assets/icon/app_icon.png" width="112" alt="Ather Messenger"/>
 

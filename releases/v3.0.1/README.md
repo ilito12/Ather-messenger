@@ -1,4 +1,4 @@
-﻿# Ather Messenger Beta 3.0.1 — бинарные сборки
+# Ather Messenger Beta 3.0.1 — бинарные сборки
 
 Артефакты этой версии приложены к GitHub Release:
 **[v3.0.1-beta](https://github.com/ilito12/Ather-messenger/releases/tag/v3.0.1-beta)**
