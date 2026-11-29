@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 <img src="assets/icon/app_icon.png" width="112" alt="Ather Messenger"/>
 
@@ -7,7 +7,7 @@
 **Приватный мессенджер с E2EE, кружками своей формы и полным контролем над аккаунтом.**
 
 <p>
-  <a href="https://github.com/ilito12/Aether-messenger/releases/tag/v3.0.1-beta"><img alt="version" src="https://img.shields.io/badge/BETA-3.0.1-3EE68A?style=for-the-badge&labelColor=040705&logo=github&logoColor=3EE68A"></a>
+  <a href="https://github.com/ilito12/Ather-messenger/releases/tag/v3.0.1-beta"><img alt="version" src="https://img.shields.io/badge/BETA-3.0.1-3EE68A?style=for-the-badge&labelColor=040705&logo=github&logoColor=3EE68A"></a>
   <img alt="platform" src="https://img.shields.io/badge/platform-Android%20%7C%20Windows-3EE68A?style=for-the-badge&labelColor=040705&logo=flutter&logoColor=3EE68A">
   <img alt="license" src="https://img.shields.io/badge/license-MIT-3EE68A?style=for-the-badge&labelColor=040705&logo=opensourceinitiative&logoColor=3EE68A">
   <img alt="build" src="https://img.shields.io/badge/build-3001-3EE68A?style=for-the-badge&labelColor=040705">
@@ -31,10 +31,10 @@
 
 | Платформа | Файл | Размер |
 |-----------|------|--------|
-| Android · arm64 (рекомендуется) | [`ather_v3.0.1_arm64.apk`](https://github.com/ilito12/Aether-messenger/releases/download/v3.0.1-beta/ather_v3.0.1_arm64.apk) | 38.4 MB |
-| Android · armeabi-v7a | [`ather_v3.0.1_armeabi.apk`](https://github.com/ilito12/Aether-messenger/releases/download/v3.0.1-beta/ather_v3.0.1_armeabi.apk) | 35.0 MB |
-| Android · x86_64 (эмулятор) | [`ather_v3.0.1_x86_64.apk`](https://github.com/ilito12/Aether-messenger/releases/download/v3.0.1-beta/ather_v3.0.1_x86_64.apk) | 41.2 MB |
-| Windows 10/11 x64 | [`ather_v3.0.1_windows.zip`](https://github.com/ilito12/Aether-messenger/releases/download/v3.0.1-beta/ather_v3.0.1_windows.zip) | ~20 MB |
+| Android · arm64 (рекомендуется) | [`ather_v3.0.1_arm64.apk`](https://github.com/ilito12/Ather-messenger/releases/download/v3.0.1-beta/ather_v3.0.1_arm64.apk) | 38.4 MB |
+| Android · armeabi-v7a | [`ather_v3.0.1_armeabi.apk`](https://github.com/ilito12/Ather-messenger/releases/download/v3.0.1-beta/ather_v3.0.1_armeabi.apk) | 35.0 MB |
+| Android · x86_64 (эмулятор) | [`ather_v3.0.1_x86_64.apk`](https://github.com/ilito12/Ather-messenger/releases/download/v3.0.1-beta/ather_v3.0.1_x86_64.apk) | 41.2 MB |
+| Windows 10/11 x64 | [`ather_v3.0.1_windows.zip`](https://github.com/ilito12/Ather-messenger/releases/download/v3.0.1-beta/ather_v3.0.1_windows.zip) | ~20 MB |
 
 > Зеркало APK: Supabase Storage — [`arm64`](https://xafgeschfbsowypcchjv.supabase.co/storage/v1/object/public/apk/ather_v3.0.1_arm64.apk) · [`armeabi`](https://xafgeschfbsowypcchjv.supabase.co/storage/v1/object/public/apk/ather_v3.0.1_armeabi.apk) · [`x86_64`](https://xafgeschfbsowypcchjv.supabase.co/storage/v1/object/public/apk/ather_v3.0.1_x86_64.apk)
 
@@ -130,8 +130,8 @@
 ## 🚀 Быстрый старт (разработка)
 
 ```bash
-git clone https://github.com/ilito12/Aether-messenger.git
-cd Aether-messenger
+git clone https://github.com/ilito12/Ather-messenger.git
+cd Ather-messenger
 flutter pub get
 flutter run --dart-define=SUPABASE_URL=... --dart-define=SUPABASE_ANON_KEY=...
 ```
@@ -156,7 +156,7 @@ flutter test      # 25/25
 
 - Личный Telegram: [@ilitochik12](https://t.me/ilitochik12)
 - Проектный канал: [@Project12root](https://t.me/Project12root)
-- Релизы: [github.com/ilito12/Aether-messenger/releases](https://github.com/ilito12/Aether-messenger/releases)
+- Релизы: [github.com/ilito12/Ather-messenger/releases](https://github.com/ilito12/Ather-messenger/releases)
 
 ---
 

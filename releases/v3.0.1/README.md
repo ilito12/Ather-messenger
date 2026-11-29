@@ -1,7 +1,7 @@
-# Ather Messenger Beta 3.0.1 — бинарные сборки
+﻿# Ather Messenger Beta 3.0.1 — бинарные сборки
 
 Артефакты этой версии приложены к GitHub Release:
-**[v3.0.1-beta](https://github.com/ilito12/Aether-messenger/releases/tag/v3.0.1-beta)**
+**[v3.0.1-beta](https://github.com/ilito12/Ather-messenger/releases/tag/v3.0.1-beta)**
 
 | Файл | Размер | SHA-256 |
 |------|--------|---------|
@@ -12,10 +12,10 @@
 
 Прямые ссылки на GitHub Release:
 
-- https://github.com/ilito12/Aether-messenger/releases/download/v3.0.1-beta/ather_v3.0.1_arm64.apk
-- https://github.com/ilito12/Aether-messenger/releases/download/v3.0.1-beta/ather_v3.0.1_armeabi.apk
-- https://github.com/ilito12/Aether-messenger/releases/download/v3.0.1-beta/ather_v3.0.1_x86_64.apk
-- https://github.com/ilito12/Aether-messenger/releases/download/v3.0.1-beta/ather_v3.0.1_windows.zip
+- https://github.com/ilito12/Ather-messenger/releases/download/v3.0.1-beta/ather_v3.0.1_arm64.apk
+- https://github.com/ilito12/Ather-messenger/releases/download/v3.0.1-beta/ather_v3.0.1_armeabi.apk
+- https://github.com/ilito12/Ather-messenger/releases/download/v3.0.1-beta/ather_v3.0.1_x86_64.apk
+- https://github.com/ilito12/Ather-messenger/releases/download/v3.0.1-beta/ather_v3.0.1_windows.zip
 
 Зеркало APK (Supabase Storage):
 
