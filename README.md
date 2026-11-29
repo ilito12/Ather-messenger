@@ -1,26 +1,29 @@
 <div align="center">
 
-<img src="assets/icon/app_icon.png" width="120" alt="Ather Messenger"/>
+<img src="assets/icon/app_icon.png" width="112" alt="Ather Messenger"/>
 
 # ATHER MESSENGER&nbsp;//&nbsp;BETA&nbsp;3.0.1
 
 **Приватный мессенджер с E2EE, кружками своей формы и полным контролем над аккаунтом.**
 
 <p>
-  <a href="https://github.com/ilito12/Aether-messenger/releases/tag/v3.0.1-beta"><img alt="version" src="https://img.shields.io/badge/BETA-3.0.1-3EE68A?style=for-the-badge&labelColor=040705&logo=github"></a>
-  <img alt="platform" src="https://img.shields.io/badge/platform-Android%20%7C%20Windows-3EE68A?style=for-the-badge&labelColor=040705">
-  <img alt="license" src="https://img.shields.io/badge/license-MIT-3EE68A?style=for-the-badge&labelColor=040705">
+  <a href="https://github.com/ilito12/Aether-messenger/releases/tag/v3.0.1-beta"><img alt="version" src="https://img.shields.io/badge/BETA-3.0.1-3EE68A?style=for-the-badge&labelColor=040705&logo=github&logoColor=3EE68A"></a>
+  <img alt="platform" src="https://img.shields.io/badge/platform-Android%20%7C%20Windows-3EE68A?style=for-the-badge&labelColor=040705&logo=flutter&logoColor=3EE68A">
+  <img alt="license" src="https://img.shields.io/badge/license-MIT-3EE68A?style=for-the-badge&labelColor=040705&logo=opensourceinitiative&logoColor=3EE68A">
   <img alt="build" src="https://img.shields.io/badge/build-3001-3EE68A?style=for-the-badge&labelColor=040705">
+  <img alt="security" src="https://img.shields.io/badge/security-AES--256%2FGCM-3EE68A?style=for-the-badge&labelColor=040705">
 </p>
 
 <p>
-  <a href="https://t.me/ilitochik12"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-@ilitochik12-3EE68A?style=for-the-badge&labelColor=040705&logo=telegram"></a>
-  <a href="https://t.me/Project12root"><img alt="Channel" src="https://img.shields.io/badge/Channel-@Project12root-3EE68A?style=for-the-badge&labelColor=040705&logo=telegram"></a>
+  <a href="https://t.me/ilitochik12"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-@ilitochik12-3EE68A?style=for-the-badge&labelColor=040705&logo=telegram&logoColor=3EE68A"></a>
+  <a href="https://t.me/Project12root"><img alt="Channel" src="https://img.shields.io/badge/Channel-@Project12root-3EE68A?style=for-the-badge&labelColor=040705&logo=telegram&logoColor=3EE68A"></a>
 </p>
 
 `SYS// E2EE AES-256` · `SYS// SUPABASE RLS` · `SYS// FLUTTER`
 
 </div>
+
+<img src="docs/demo.svg" alt="Ather Messenger Beta 3.0.1 — анимация" width="100%"/>
 
 ---
 
@@ -31,7 +34,7 @@
 | Android · arm64 (рекомендуется) | [`ather_v3.0.1_arm64.apk`](https://github.com/ilito12/Aether-messenger/releases/download/v3.0.1-beta/ather_v3.0.1_arm64.apk) | 38.4 MB |
 | Android · armeabi-v7a | [`ather_v3.0.1_armeabi.apk`](https://github.com/ilito12/Aether-messenger/releases/download/v3.0.1-beta/ather_v3.0.1_armeabi.apk) | 35.0 MB |
 | Android · x86_64 (эмулятор) | [`ather_v3.0.1_x86_64.apk`](https://github.com/ilito12/Aether-messenger/releases/download/v3.0.1-beta/ather_v3.0.1_x86_64.apk) | 41.2 MB |
-| Windows 10/11 x64 | [`ather_v3.0.1_windows.zip`](https://github.com/ilito12/Aether-messenger/releases/download/v3.0.1-beta/ather_v3.0.1_windows.zip) | 20.4 MB |
+| Windows 10/11 x64 | [`ather_v3.0.1_windows.zip`](https://github.com/ilito12/Aether-messenger/releases/download/v3.0.1-beta/ather_v3.0.1_windows.zip) | ~20 MB |
 
 > Зеркало APK: Supabase Storage — [`arm64`](https://xafgeschfbsowypcchjv.supabase.co/storage/v1/object/public/apk/ather_v3.0.1_arm64.apk) · [`armeabi`](https://xafgeschfbsowypcchjv.supabase.co/storage/v1/object/public/apk/ather_v3.0.1_armeabi.apk) · [`x86_64`](https://xafgeschfbsowypcchjv.supabase.co/storage/v1/object/public/apk/ather_v3.0.1_x86_64.apk)
 
@@ -39,7 +42,7 @@
 
 ---
 
-## ✨ Что нового в 3.0.1
+## ✨ Changelog 3.0.1
 
 <table>
 <tr>
